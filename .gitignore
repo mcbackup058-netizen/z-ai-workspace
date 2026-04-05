@@ -1,0 +1,22 @@
+# Binary files too large for GitHub (>100MB limit)
+.venv/
+.agent-browser/browsers/
+home/z/.bun/install/cache/
+
+# Lock files (can be regenerated)
+bun.lockb
+package-lock.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Chrome browser binary (262MB, exceeds GitHub 100MB limit)
+agent-browser-data/browsers/chrome-*/chrome
+agent-browser-data/browsers/chrome-*/chrome_*
+agent-browser-data/browsers/chrome-*/chrome_crashpad_handler
+agent-browser-data/browsers/chrome-*/chrome_sandbox
+agent-browser-data/browsers/chrome-*/lib*.so
+agent-browser-data/browsers/chrome-*/*.pak
+agent-browser-data/browsers/chrome-*/libvk*.so
+agent-browser-data/browsers/chrome-*/ WidevineCdm/
